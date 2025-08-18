@@ -117,10 +117,10 @@ Healthcheck
 Установка Zabbix Server через ansible на созданную ранее vm-zabbix  
 ![alt text](https://github.com/masterchoo495/diplom/blob/main/img/install-zabbix.png)  
 
-Переход по http://158.160.69.173  
+
 ![alt text](https://github.com/masterchoo495/diplom/blob/main/img/zabbix-apache.png)  
 
-Переход по http://158.160.69.173/zabbix и завершение настройки  
+
 ![alt text](https://github.com/masterchoo495/diplom/blob/main/img/zabbix-web.png)  
 
 Веб-интерфейс Zabbix Server  
